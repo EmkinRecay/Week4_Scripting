@@ -1,0 +1,4 @@
+ali 76 istanbul 34 5432$
+veli 23 ankara 06 4200$
+kübra 19 igdir 76 50000$
+rapheal 25 diyarbakir 21 21003$
